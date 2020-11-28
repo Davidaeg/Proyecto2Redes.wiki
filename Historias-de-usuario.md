@@ -1,8 +1,12 @@
-Registrar/ingresar como Usuario:
-Como usuario quiero registrarme e ingresar con mi nombre para tener acceso al servidor detector de virus.
+Navegar por un sitio seguro:
+Como usuario quiero poder navegar por un servidor seguro, donde no tenga miedo a perder alguna información valiosa o poner en peligro mis datos personales.
 
-Registrar Ejecutar Análisis:
-Como usuario quiero ejecutar análisis inmediatos manualmente para comprobar que no haya archivos peligrosos.
+Rapidez de respuesta:
+Como usuario quiero poder usar un servidor web que sea rápido sin tener que esperar largos periodos de tiempo para que me responda a una solicitud.
 
-Programar Análisis:
-Como usuario quiero programar análisis para que se realice a una hora deseada y no hacerlo manualmente.
+Conectarme a través del protocolo http:
+Como usuario quiero poder conectarme a un servidor web por medio del protocolo http por temas de política de la empresa.
+
+Conectarme a través del protocolo https:
+Como usuario quiero poder conectarme a un servidor web por medio del protocolo https para que me garantice mayor seguridad a través de un certificado.
+
