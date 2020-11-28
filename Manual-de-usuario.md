@@ -3,9 +3,9 @@
 
 ## Detalles del funcionamiento de la aplicación.
 
-Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor específicamente la clase "Server" o el cual nos despliega la siguiente pantalla:
+Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor específicamente la clase "Server" o el cual nos despliega la siguiente ventana:
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/serverPrincipal.PNG)
+![](https://ibb.co/3mxMLbG)
 
 De esta manera el servidor ya estará corriendo en nuestro sistema, esperando cualquier petición de un cliente para aceptarlo y quedar pendiente a las peticiones deseadas por el cliente. 
 
