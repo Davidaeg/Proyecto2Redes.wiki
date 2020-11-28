@@ -13,17 +13,17 @@ Ya tienes la aplicación corriendo ahora tienes que levantar el servidor, a cont
 
 Y listo ya tienes el servidor HTTPS corriendo en tu computador:
 
-Ahora puedes abrir el navegador y escribir la siguiente dirección:
-
-> > https://localhost:8080
-
+Ahora puedes abrir el navegador y escribir la siguiente dirección e ingresar:
+```
+https://localhost:8080
+```
 ![localhost](https://i.ibb.co/QQ9BRZM/image.png)
 
+Una vez ingresado al link se podrá ver  un página web cómo está en donde se listan los archivos .html que hay en el servidor
 
+![](https://i.ibb.co/2cMJJWP/image.png)
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/serverDetecciones.PNG)
-
-De esta manera se mostrará el nombre del cliente, el archivo detectado como peligros y finalmente se muestran los hash de cada archivo.
+Puedes seleccionar cualquiera de ellas y ver que el servidor te redirecciona a esas páginas.
 
 En el lado del Cliente, debemos ejecutar la clase "Client" la cual nos despliega la siguiente pantalla:
 
