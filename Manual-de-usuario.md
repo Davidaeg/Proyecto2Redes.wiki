@@ -31,6 +31,8 @@ Se puede observar que la dirección pasa por el localhost y por el puerto 8080 l
 
 Y se puede observar el candadito de conexión segura por ser HTTPS, en este caso estamos usando firefox y lanza una alerta y es porque el certificado que estamos usando es de pruebas y no está respaldado por una institución oficial, esa alerta saldrá diferente en cada navegador.
 
+![https](https://i.ibb.co/bsMdyhW/imagen.png)
+
 A continuación se va probar el servidor HTTP, primero hay que detener el servidor que está corriendo presionando en el botón detener se activarán de nuevo los botones de servidores, se seleccionará HTTP:
 
 ![](https://i.ibb.co/yns5SmZ/imagen.png)
