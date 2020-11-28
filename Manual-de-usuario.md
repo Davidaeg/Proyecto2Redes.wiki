@@ -7,9 +7,19 @@ Lo primero que se debe realizar para el funcionamiento de la aplicación es ejec
 
  ![Servidor](https://i.ibb.co/4RbY5L9/image.png) 
 
-De esta manera el servidor ya estará corriendo en nuestro sistema, esperando cualquier petición de un cliente para aceptarlo y quedar pendiente a las peticiones deseadas por el cliente. 
+Ya tienes la aplicación corriendo ahora tienes que levantar el servidor, a continuación vamos a probar el servidor HTTPS, así que selecciona el botón HTTPS y la interfaz se verá así:
 
-Otra de las funcionalidades del servidor es poder ver los registros de archivos detectados como potencialmente peligrosos por parte de los clientes, para ellos debe presionar el botón "VER DETECCIONES" y se desplegará la siguiente ventana:
+![Servidor HTTP corriendo](https://i.ibb.co/fp8JzgM/image.png) 
+
+Y listo ya tienes el servidor HTTPS corriendo en tu computador:
+
+Ahora puedes abrir el navegador y escribir la siguiente dirección:
+
+> > https://localhost:8080
+
+![localhost](https://i.ibb.co/QQ9BRZM/image.png)
+
+
 
 ![](https://github.com/jose0497/Entregable1Investigacion/blob/master/serverDetecciones.PNG)
 
