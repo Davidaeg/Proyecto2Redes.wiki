@@ -23,32 +23,25 @@ Una vez ingresado al link se podrá ver  un página web cómo está en donde se 
 
 ![](https://i.ibb.co/2cMJJWP/image.png)
 
-Puedes seleccionar cualquiera de ellas y ver que el servidor te redirecciona a esas páginas.
+Puede seleccionar cualquiera de ellas y ver que el servidor redirecciona a esas páginas.
 
-En el lado del Cliente, debemos ejecutar la clase "Client" la cual nos despliega la siguiente pantalla:
+![](https://i.ibb.co/JKzJhHb/imagen.png)
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientPrincipal.PNG)
+Se puede observar que la dirección pasa por el localhost y por el puerto 8080 lo que quiere decir que se está útilizando el servidor que se ejecuta.
 
-En esta ventana podemos realizar las distintas funcionalidades del cliente como registrarnos en el servidor, escanear nuestro equipo para encontrar algunos archivos peligrosos o infectados y finalmente se podrá indicar una fecha y hora específica para escanear nuestro equipo.
+Y se puede observar el candadito de conexión segura por ser HTTPS, en este caso estamos usando firefox y lanza una alerta y es porque el certificado que estamos usando es de pruebas y no está respaldado por una institución oficial, esa alerta saldrá diferente en cada navegador.
 
-Como paso numero uno debemos presionar el botón "INGRESAR". Al pulsarlo se nos muestra la siguiente pantalla:
+A continuación se va probar el servidor HTTP, primero hay que detener el servidor que está corriendo presionando en el botón detener se activarán de nuevo los botones de servidores, se seleccionará HTTP:
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientIngresar2.PNG)
+![](https://i.ibb.co/yns5SmZ/imagen.png)
 
-Se nos desplegará un espacio en el cual debemos ingresar nuestro nombre y la IP que se usaran para registrarnos y comunicarnos con el servidor. Una vez que ingresemos los datos pulsamos "Aceptar".
+Ahora puedes abrir el navegador y escribir la siguiente dirección e ingresar:
+```
+http://localhost:8080
+```
+Una vez ingresado al link se podrá ver la misma web anterior pero está vez sin el candadito que representa la seguridad HTTPS:
 
-Una vez que nos registramos en el servidor, pasamos al paso dos en donde podremos escanear nuestro equipo, para ello presionamos el botón "ESCANEAR AHORA" el cual permitirá escanear de manera automática nuestro equipo.
+![](https://i.ibb.co/zbgR2L1/imagen.png)
 
-Si queremos escanear nuestro dispositivo en una determinada fecha y hora presionamos "PROGRAMAR", el cual nos despliega el siguiente espacio:
+De igual forma puedes navegar por las páginas y ver su contenido. Si quieres ver nuevas páginas basta con que crees nuevos archivos html en el directorio files del proyecto.
 
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientProgramar.PNG)
-
-En este espacio, debemos ingresar la fecha y la hora en la que deseamos que empiece la revisión del sistema, una vez que completamos estos espacios pulsamos el botón "Aceptar" de esta manera nuestro sistema queda configurado para escanear nuestro equipo en una determinada fecha.
-
-Las siguientes dos imágenes muestran como el cliente interactúa con el servidor, para ello se muestran mensajes en la pantalla. Por otra parte le permite al usuario identificar que se detectó algún archivo malicioso o si por el contrario su equipo está libre de infecciones.
-
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientDetectado.PNG)
-
-![](https://github.com/jose0497/Entregable1Investigacion/blob/master/clientNoDetectado.PNG)
-
-## Referencia consultada
