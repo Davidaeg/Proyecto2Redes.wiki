@@ -5,7 +5,8 @@
 
 Lo primero que se debe realizar para el funcionamiento de la aplicación es ejecutar el servidor específicamente la clase "Server" o el cual nos despliega la siguiente ventana:
 
-![](https://ibb.co/3mxMLbG)
+[[https://ibb.co/3mxMLbG|alt=Ventana Server]]
+
 
 De esta manera el servidor ya estará corriendo en nuestro sistema, esperando cualquier petición de un cliente para aceptarlo y quedar pendiente a las peticiones deseadas por el cliente. 
 
