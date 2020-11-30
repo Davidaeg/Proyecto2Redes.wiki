@@ -43,7 +43,7 @@ http://localhost:8080
 ```
 Una vez ingresado al link se podrá ver la misma web anterior pero está vez sin el candadito que representa la seguridad HTTPS:
 
-![](https://i.ibb.co/zbgR2L1/imagen.png)
+![](https://i.ibb.co/J3DzjZj/imagen.png)
 
 De igual forma puedes navegar por las páginas y ver su contenido. Si quieres ver nuevas páginas basta con que crees nuevos archivos html en el directorio files del proyecto.
 
