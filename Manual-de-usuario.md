@@ -21,11 +21,11 @@ https://localhost:8080
 
 Una vez ingresado al link se podrá ver  un página web cómo está en donde se listan los archivos .html que hay en el servidor
 
-![](https://i.ibb.co/2cMJJWP/image.png)
+![](https://i.ibb.co/hKJfrqB/imagen.png)
 
-Puede seleccionar cualquiera de ellas y ver que el servidor redirecciona a esas páginas.
+Puede seleccionar cualquiera de ellas y ver que el servidor redirecciona a esas páginas en la siguiente imagen se seleccionó Venta.
 
-![](https://i.ibb.co/JKzJhHb/imagen.png)
+![](https://i.ibb.co/374Tbd1/imagen.png)
 
 Se puede observar que la dirección pasa por el localhost y por el puerto 8080 lo que quiere decir que se está útilizando el servidor que se ejecuta.
 
